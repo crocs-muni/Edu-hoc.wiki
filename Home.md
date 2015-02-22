@@ -11,5 +11,5 @@ Project is currently using Arduino compatible hardware for physical realization 
 
 ## Licencing
 
-Project is developed at the [Centre for Research on Cryptography and Security, Masaryk University, Brno, Czech Republic](crcs.cz). It's licensed under MIT licence, see the file in the repository root. The project uses some third party code as documented in following list:
+Project is developed at the [Centre for Research on Cryptography and Security, Masaryk University, Brno, Czech Republic](http://crcs.cz). It's licensed under MIT licence, see the file in the repository root. The project uses some third party code as documented in following list:
 * **Bare-Arduino-Project** developed by Ladislas de Toldi under MIT license, details to this project can be found in corresponding folder in repository root.  
