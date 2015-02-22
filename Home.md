@@ -6,8 +6,7 @@ Project will supply various working examples of code for individual nodes, exerc
 
 ## Technical details
 
-Project is currently using Arduino compatible hardware for physical realization of network, and ease of use is ensured with use of Bare-Arduino-Project https://github.com/ladislas/Bare-Arduino-Project 
-
+Project is currently using Arduino compatible hardware for physical realization of network, and ease of use is ensured with use of Bare-Arduino-Project for installation instructions and other issues regarding this part of project please refer to: https://github.com/ladislas/Bare-Arduino-Project  
 
 ## Licencing
 
