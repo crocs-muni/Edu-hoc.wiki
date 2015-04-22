@@ -8,6 +8,8 @@ Project will supply various working examples of code for individual nodes, exerc
 
 Project is currently using Arduino compatible hardware for physical realization of network, and ease of use is ensured with use of Bare-Arduino-Project for installation instructions and other issues regarding this part of project please refer to: https://github.com/ladislas/Bare-Arduino-Project  
 
+JeeLib advanced setup guide can be found at: http://tools.jeelabs.org/rfm12b.html
+
 ## Licencing
 
 Project is developed at the [Centre for Research on Cryptography and Security, Masaryk University, Brno, Czech Republic](http://crcs.cz). It's licensed under MIT licence, see the file in the repository root. The project uses some third party code as documented in following list:
