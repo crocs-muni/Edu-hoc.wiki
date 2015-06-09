@@ -1,6 +1,6 @@
 ### June
 * Arduino video (20.6.)
-* 1st milestone
+* 1st milestone - jeenodes working, mass upload, communicate with them and capture serial from them. Automatic functionning of RF12 demo
 
 ### July
 * [1st scenario]( https://github.com/crocs-muni/Edu-hoc/issues/4)
