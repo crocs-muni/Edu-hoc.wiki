@@ -3,12 +3,12 @@
 * 1st milestone
 
 ### July
-* 1st scenario #5
-* scenario evaluation #4
+* [1st scenario]( https://github.com/crocs-muni/Edu-hoc/issues/4)
+* [scenario evaluation](https://github.com/crocs-muni/Edu-hoc/issues/6)
 * WSN wiki clean up
 
 ### August
-* 2nd scenario #6
+* [2nd scenario](https://github.com/crocs-muni/Edu-hoc/issues/5)
 * testing and fixing
 
 ### September
