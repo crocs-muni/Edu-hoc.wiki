@@ -11,6 +11,7 @@
 * [2nd scenario](https://github.com/crocs-muni/Edu-hoc/issues/5)
 * testing and fixing
 * translate video
+* 31. 1 st scenario demo
 
 ### September
 * 2nd milesotne
